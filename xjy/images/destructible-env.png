@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 800 600">
+  <!-- 背景 -->
+  <rect width="800" height="600" fill="#0a0a1a"/>
+  
+  <!-- 城市背景 -->
+  <g opacity="0.6">
+    <rect x="100" y="300" width="80" height="200" fill="#1a1a2e"/>
+    <rect x="200" y="250" width="100" height="250" fill="#16213e"/>
+    <rect x="320" y="280" width="90" height="220" fill="#1a1a2e"/>
+    <rect x="430" y="220" width="120" height="280" fill="#16213e"/>
+    <rect x="570" y="260" width="70" height="240" fill="#1a1a2e"/>
+  </g>
+  
+  <!-- 爆炸效果 -->
+  <g transform="translate(470, 250)">
+    <circle r="30" fill="#ff6b35" opacity="0.8">
+      <animate attributeName="r" values="30;50;30" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0.4;0.8" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="40" fill="#ffbe0b" opacity="0.6">
+      <animate attributeName="r" values="40;60;40" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="50" fill="#ff006e" opacity="0.4">
+      <animate attributeName="r" values="50;70;50" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- 破坏的建筑碎片 -->
+  <g>
+    <path d="M470,250 L490,230 L485,210 L465,230 Z" fill="#e94560">
+      <animateTransform attributeName="transform" type="translate" values="0,0;10,-20;20,-40;30,-60" dur="2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="0;10;20;30" additive="sum" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M475,255 L485,255 L480,235 L470,235 Z" fill="#0f3460">
+      <animateTransform attributeName="transform" type="translate" values="0,0;20,-15;40,-30;60,-45" dur="1.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="0;-15;-30;-45" additive="sum" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- 地面效果 -->
+  <path d="M0,500 Q400,550 800,500 L800,600 L0,600 Z" fill="#16213e"/>
+  
+  <!-- 标题 -->
+  <text x="400" y="100" font-family="Arial, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#ffffff">可破坏环境</text>
+  
+  <!-- 科技线条装饰 -->
+  <path d="M50,100 L750,100" stroke="#00f5d4" stroke-width="2" opacity="0.3">
+    <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M50,550 L750,550" stroke="#00f5d4" stroke-width="2" opacity="0.3">
+    <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3s" repeatCount="indefinite"/>
+  </path>
+</svg>
